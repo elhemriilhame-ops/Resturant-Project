@@ -1,0 +1,160 @@
+
+body {
+  font-family: Arial ;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background-color: rgb(214, 251, 251);
+  
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(115, 188, 248);
+  padding: 1rem 2rem;
+}
+
+h1 {
+  color:black ;
+  font-size: 1.5rem;
+}
+
+.links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.links a {
+  color:black;
+  text-decoration: none;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+
+.hero {
+  color:black;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.btn {
+  background-color: red ;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background: rgb(38, 160, 201);
+}
+
+.menu-section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.menu-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.menu-items {
+  background:rgb(250, 229, 191) ;
+  border-radius: 5px;
+  padding: 15px;
+  width: 250px;
+  box-shadow: 0 0 10px rgba(25, 24, 24, 0.1);
+}
+
+.menu-items img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+
+.About {
+  background: rgb(115, 188, 248);
+  padding: 50px 20px;
+}
+
+.A-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+}
+
+.About img {
+  width: 400px;
+  border-radius: 10px;
+}
+
+.contact {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+form {
+  max-width: 400px;
+  height: 300px;
+  margin:  auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+ input,textarea {
+  padding: 15px;
+  border: 1px solid ;
+  border-radius: 5px;
+}
+
+button {
+  background: rgb(22, 20, 20);
+  color: white;
+  padding: 15px;
+  border: none;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: grey;
+}
+
+
+footer {
+  background:rgb(115, 188, 248);
+  color: black;
+  text-align: center;
+  padding: 15px;
+
+}
+.Reseaux{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px; }
+    a{ text-decoration: none;}
+
+
+@media (max-width: 768px) {
+  .menu-container, .A-container {
+    flex-direction: column;
+  }
+
+  .links {
+    flex-direction: column;
+    align-items: center;
+  }
+}
